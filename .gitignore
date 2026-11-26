@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# рабочие материалы, не для публикации
+/img*.png
+/reference/
+/index.js
