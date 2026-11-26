@@ -218,28 +218,6 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .step p{color:var(--muted);font-size:15px}
 .tag{margin-left:8px;font-size:11px;font-weight:600;background:var(--yellow);padding:3px 7px;border-radius:5px;vertical-align:middle;text-transform:uppercase;letter-spacing:.05em}
 
-/* план квартиры */
-.plan{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:stretch}
-.plan__box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative}
-.plan__box .mono{position:absolute;top:18px;left:22px;color:var(--muted)}
-.plan svg{width:100%;height:auto;margin-top:22px}
-.room rect{fill:var(--paper);stroke:var(--ink);stroke-width:3;transition:fill .35s var(--ease)}
-.room text{font:500 14px var(--body);fill:var(--ink);pointer-events:none}
-.room{cursor:pointer;outline:none}
-.room:hover rect,.room:focus-visible rect{fill:#FFF3B0}
-.room.on rect{fill:var(--yellow)}
-.room.on text{font-weight:700}
-.dim{stroke:var(--muted);stroke-width:1;fill:none}
-.dim-t{font:500 11px var(--body);fill:var(--muted)}
-.plan__info{background:var(--ink);color:var(--paper);border-radius:var(--r);padding:34px;display:flex;flex-direction:column}
-.plan__info .mono{color:#a9a59b}
-.plan__info h3{font-size:36px;color:var(--yellow);margin:14px 0}
-.plan__info p{color:#c7c3b8}
-.plan__info ul{list-style:none;margin:22px 0 28px;display:grid;gap:10px}
-.plan__info li{display:flex;gap:12px;align-items:flex-start}
-.plan__info li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;background:var(--yellow);transform:rotate(45deg)}
-.plan__info .btn{margin-top:auto;align-self:flex-start}
-.swap{animation:swap .45s var(--ease)}
 
 /* вопросы */
 .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
@@ -321,7 +299,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   .head__in{gap:8px;padding:7px 7px 7px 14px}
   .head .btn{display:none}
   .hcall{display:grid;margin-left:auto}
-  .hero__grid,.plan,.faq,.contact,.calc__grid{grid-template-columns:1fr}
+  .hero__grid,.faq,.contact,.calc__grid{grid-template-columns:1fr}
   .result{position:static}
   .peek{display:flex}
   .smeta{max-width:520px;width:100%;margin:10px auto 0}
@@ -350,7 +328,6 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
   .ticks{padding-right:0}
   .qa button{font-size:18px}
   .qa__a p{padding-right:0}
-  .room text{font-size:22px}
   .cbox{padding:26px 20px}
   .hero__facts{gap:20px}
 }

@@ -1,7 +1,7 @@
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
 import Calculator from './components/Calculator.jsx'
-import { Why, Steps, Rooms, Faq, Contacts, Footer, MobileBar } from './components/Sections.jsx'
+import { Why, Steps, Faq, Contacts, Footer, MobileBar } from './components/Sections.jsx'
 import { useReveal } from './motion.js'
 
 export default function App() {
@@ -14,7 +14,6 @@ export default function App() {
         <Calculator />
         <Why />
         <Steps />
-        <Rooms />
         <Faq />
         <Contacts />
       </main>

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { COMPARE, CONTACTS, FAQ, ROOMS, STEPS } from '../data.js'
+import { COMPARE, CONTACTS, FAQ, STEPS } from '../data.js'
 
 export function Why() {
   return (
@@ -41,52 +41,6 @@ export function Steps() {
               <p>{text}</p>
             </div>
           ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
-export function Rooms() {
-  const [active, setActive] = useState(ROOMS[0].id)
-  const room = ROOMS.find(r => r.id === active)
-  return (
-    <section className="sec sec--tight" id="rooms">
-      <div className="wrap">
-        <div className="sec__head">
-          <div><div className="kicker mono">Ремонт по комнатам</div><h2 className="rv">Нажмите на комнату,<br />которую пора обновить</h2></div>
-          <p className="rv" style={{ '--d': '.1s' }}>Делаем всю квартиру или одну комнату. Покажем, что входит в работу.</p>
-        </div>
-        <div className="plan">
-          <div className="plan__box rv">
-            <span className="mono">План · 2-комн. квартира</span>
-            <svg viewBox="0 0 640 460" role="group" aria-label="План квартиры: выберите комнату">
-              <g aria-hidden="true">
-                <path className="dim" d="M40 440H600M40 432v16M600 432v16" /><text className="dim-t" x="300" y="434">11 200</text>
-                <path className="dim" d="M620 40V420M612 40h16M612 420h16" /><text className="dim-t" x="612" y="236" transform="rotate(90 612 236)">7 600</text>
-              </g>
-              {ROOMS.map(r => {
-                const [x, y, w, h] = r.rect
-                const pick = () => setActive(r.id)
-                return (
-                  <g key={r.id} className={`room${active === r.id ? ' on' : ''}`} tabIndex={0} role="button"
-                    aria-label={r.label || r.name} aria-pressed={active === r.id} onClick={pick}
-                    onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick() } }}>
-                    <rect x={x} y={y} width={w} height={h} /><text x={x + 16} y={y + 32}>{r.name}</text>
-                  </g>
-                )
-              })}
-            </svg>
-          </div>
-          <div className="plan__info rv" style={{ '--d': '.1s' }}>
-            <div key={room.id} className="swap" aria-live="polite">
-              <span className="mono">Выбрано</span>
-              <h3>{room.label || room.name}</h3>
-              <p>{room.text}</p>
-              <ul>{room.list.map(x => <li key={x}>{x}</li>)}</ul>
-            </div>
-            <a className="btn btn--y" href="#calc">Посчитать стоимость <span className="arr">→</span></a>
-          </div>
         </div>
       </div>
     </section>
